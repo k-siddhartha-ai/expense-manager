@@ -22,7 +22,7 @@
   ![CSS3](https://img.shields.io/badge/CSS3-Design%20Tokens-1572B6?style=for-the-badge&logo=css3&logoColor=white)
   ![JavaScript](https://img.shields.io/badge/JavaScript-ES2024-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
   ![Vercel](https://img.shields.io/badge/Vercel-Production-000000?style=for-the-badge&logo=vercel&logoColor=white)
-  ![Lighthouse 100](https://img.shields.io/badge/Lighthouse-100%2F100%2F100-16A34A?style=for-the-badge)
+  ![Lighthouse Perfect Score](https://img.shields.io/badge/Lighthouse-Perfect%20Score-16A34A?style=for-the-badge)
 
   ---
   > 🌐 **Live Demo:** [**https://expense-manager-one-chi.vercel.app**](https://expense-manager-one-chi.vercel.app)
