@@ -1,0 +1,125 @@
+.expense-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 20px 15px 22px;
+  transition: background-color 0.16s ease;
+}
+
+.expense-item:hover {
+  background: linear-gradient(90deg, var(--cat-soft), var(--color-surface) 42%);
+}
+
+.expense-item__stripe {
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 4px;
+  border-radius: 0 4px 4px 0;
+  background: var(--cat);
+}
+
+.expense-item__icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--cat-soft);
+  color: var(--cat);
+  border: 1px solid var(--cat-border);
+}
+
+.expense-item__main {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.expense-item__top {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.expense-item__title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--color-text);
+  overflow-wrap: anywhere;
+}
+
+.expense-item__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: var(--cat-soft);
+  color: var(--cat-text);
+  border: 1px solid var(--cat-border);
+}
+
+.expense-item__badge::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--cat);
+}
+
+.expense-item__date {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.expense-item__side {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 0 0 auto;
+}
+
+.expense-item__amount {
+  font-size: 1.02rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.expense-item__actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.expense-item__btn {
+  gap: 5px;
+}
+
+@media (max-width: 640px) {
+  .expense-item {
+    flex-wrap: wrap;
+    gap: 10px 12px;
+    padding: 14px 16px 14px 18px;
+  }
+
+  .expense-item__main {
+    flex: 1 1 calc(100% - 56px);
+  }
+
+  .expense-item__side {
+    width: 100%;
+    justify-content: space-between;
+    padding-top: 10px;
+    border-top: 1px dashed var(--color-border);
+  }
+}
