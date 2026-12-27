@@ -19,10 +19,10 @@
 
   ![React 19](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
   ![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-  ![CSS3](https://img.shields.io/badge/CSS-Custom%20Properties-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+  ![CSS3](https://img.shields.io/badge/CSS3-Design%20Tokens-1572B6?style=for-the-badge&logo=css3&logoColor=white)
   ![JavaScript](https://img.shields.io/badge/JavaScript-ES2024-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
   ![Vercel](https://img.shields.io/badge/Vercel-Production-000000?style=for-the-badge&logo=vercel&logoColor=white)
-  ![Lighthouse](https://img.shields.io/badge/Lighthouse-100%2F100%2F100-16A34A?style=for-the-badge&logo=lighthouse&logoColor=white)
+  ![Lighthouse 100](https://img.shields.io/badge/Lighthouse-100%2F100%2F100-16A34A?style=for-the-badge)
 
   ---
   > 🌐 **Live Demo:** [**https://expense-manager-one-chi.vercel.app**](https://expense-manager-one-chi.vercel.app)
